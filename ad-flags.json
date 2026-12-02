@@ -1,7 +1,7 @@
 {
   "dashboardBanner": true,
-  "otherPageBanners": false,
-  "sessionStartInterstitial": false,
-  "sessionCompleteInterstitial": false,
-  "dashboardInterstitialPreview": false
+  "otherPageBanners": true,
+  "sessionStartInterstitial": true,
+  "sessionCompleteInterstitial": true,
+  "dashboardInterstitialPreview": true
 }
