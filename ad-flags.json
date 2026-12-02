@@ -7,7 +7,7 @@
   "addExamInterstitial": false,
   "statsTrendBanner": false,
   "statsConsistencyBanner": false,
-  "coldStartAppOpen": false,
-  "androidAppOpenAdUnitId": "",
-  "iosAppOpenAdUnitId": ""
+  "coldStartAppOpen": true,
+  "androidAppOpenAdUnitId": "ca-app-pub-7374817947571683/4363228208",
+  "iosAppOpenAdUnitId": "ca-app-pub-7374817947571683/2654772741"
 }
