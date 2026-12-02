@@ -3,5 +3,11 @@
   "otherPageBanners": true,
   "sessionStartInterstitial": true,
   "sessionCompleteInterstitial": true,
-  "dashboardInterstitialPreview": true
+  "dashboardInterstitialPreview": true,
+  "addExamInterstitial": false,
+  "statsTrendBanner": false,
+  "statsConsistencyBanner": false,
+  "coldStartAppOpen": false,
+  "androidAppOpenAdUnitId": "",
+  "iosAppOpenAdUnitId": ""
 }
