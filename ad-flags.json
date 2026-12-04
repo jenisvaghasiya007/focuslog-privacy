@@ -5,8 +5,8 @@
   "sessionCompleteInterstitial": true,
   "dashboardInterstitialPreview": false,
   "addExamInterstitial": false,
-  "statsTrendBanner": false,
-  "statsConsistencyBanner": false,
+  "statsTrendBanner": true,
+  "statsConsistencyBanner": true,
   "coldStartAppOpen": true,
   "androidAppOpenAdUnitId": "ca-app-pub-7374817947571683/4363228208",
   "iosAppOpenAdUnitId": "ca-app-pub-7374817947571683/2654772741"
