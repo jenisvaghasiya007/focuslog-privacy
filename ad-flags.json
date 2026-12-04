@@ -3,7 +3,7 @@
   "otherPageBanners": true,
   "sessionStartInterstitial": true,
   "sessionCompleteInterstitial": true,
-  "dashboardInterstitialPreview": true,
+  "dashboardInterstitialPreview": false,
   "addExamInterstitial": false,
   "statsTrendBanner": false,
   "statsConsistencyBanner": false,
